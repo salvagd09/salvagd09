@@ -1,9 +1,16 @@
 ![Español](https://img.shields.io/badge/Español-F7CD3A?style=for-the-badge&logoColor=white)
 ![English](https://img.shields.io/badge/English-8A93A6?style=for-the-badge&logoColor=white)
 ## Sobre mí 
-Soy un desarrollador de aplicaciones web. He realizado proyectos de gestión de ventas para restaurantes, tiendas de ropa y muebles tanto a nivel de Frontend, Backend y en el despliegue de aplicaciones. 
-Herramientas que utilizó para elaborarlas:
-- Frontend: React y NextJS
-- Backend: Javascript ,Java, Python, 
-- Base de datos: MySQL y PostgreSQL
-- DevOps: Render, Supabase y Vercel
+Soy un desarrollador de aplicaciones web que ha realizado proyectos de gestión de ventas para restaurantes, tiendas de ropa y muebles tanto a nivel de Frontend, Backend.
+Además, he apoyado en las pruebas de que las APIs funcionen correctamente usando Postman.
+## Stack principal
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot"><br><sub><b>Spring Boot</b></sub></td>
+    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"><br><sub><b>React</b></sub></td>
+    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastAPI/fastAPI.svg" alt="FastAPI"><br><sub><b>Django</b></sub></td>
+  </tr>
+</table>
+</div>
