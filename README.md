@@ -28,6 +28,7 @@ Estos son demos de 2 de mis proyectos que he hecho en todos estos años que he e
 | EcoSólido:Sistema para gestionar residuos sólidos empresariales | React · Spring Boot · Leaflet  · Supabase(PostgreSQL) · Postman · Render| [Ver](https://ecosolido-frontend.onrender.com) |
 | Sistema de inventario y gestión comercial para tienda de muebles | React · Spring Boot · Supabase(PostgreSQL) · Render | [Ver](https://cmd-gestionserviciosti.onrender.com) |
 </div>
+
 ## Contacto
 - **LinkedIn:** [salvagd09](https://www.linkedin.com/in/salvador-goicochead)
 - **Correo:** [salvagd09](mailto:salva6770@gmail.com)
