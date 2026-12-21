@@ -1,2 +1,3 @@
 ## Hola
-Soy estudiante de 8vo ciclo de la carrera de Ingeniería de Sistemas. He colaborado con proyectos de gestión de ventas para restaurantes y tiendas de ropa tanto a nivel de frontend y backend. Por ello tengo conocimientos en Javascript ,Java, SQL y en DevOps(despliegue de aplicaciones en entornos de producción).
+Soy un desarrollador de aplicaciones web. He realizado proyectos de gestión de ventas para restaurantes, tiendas de ropa y muebles tanto a nivel de Frontend, Backend y en el despliegue de aplicaciones. 
+Por ello tengo conocimientos en Javascript ,Java, Python, MySQL, PostgreSQL y en DevOps(despliegue de aplicaciones en entornos de producción).
