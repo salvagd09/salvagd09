@@ -31,4 +31,4 @@ Estos son demos de 2 de mis proyectos que he hecho en todos estos años que he e
 
 ## Contacto
 - **LinkedIn:** [salvagd09](https://www.linkedin.com/in/salvador-goicochead)
-- **Correo:** [salvagd09](mailto:salva6770@gmail.com)
+- **Correo:** [salvag6770@gmail.com](mailto:salva6770@gmail.com)
