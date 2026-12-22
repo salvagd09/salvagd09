@@ -10,29 +10,23 @@ Desarrollo aplicaciones web completas, del frontend y el backend a la base de da
 También me ocupo de la calidad: pruebo que las APIs funcionen correctamente con **Postman**, valido los datos con **SQL** y he hecho pruebas de carga con **Locust**.
 
 ## En qué estoy ahora
-- 🔭 Buscando **prácticas preprofesionales** en desarrollo de software, QA o automatización de procesos (desde enero de 2027).
-- 🛠️ Manteniendo en producción mis proyectos EcoSólido y el sistema de gestión comercial para una tienda de muebles.
-- 🌱 Reforzando pruebas automatizadas con Selenium y análisis de datos con Power BI.
+- Buscando **prácticas preprofesionales** en desarrollo de software, QA o automatización de procesos (desde enero de 2027).
+- Manteniendo en producción mis proyectos EcoSólido y el sistema de gestión comercial para una tienda de muebles.
+- Reforzando pruebas automatizadas con Selenium y análisis de datos con Power BI.
 
 ## Stack principal
 <div align="center">
 <table>
   <tr>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"><br><sub><b>React</b></sub></td>
-    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot"><br><sub><b>Spring Boot</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI"><br><sub><b>FastAPI</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"><br><sub><b>MySQL</b></sub></td>
+    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"><br><sub><b>Docker</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman"><br><sub><b>Postman</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase"><br><sub><b>Supabase</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"><br><sub><b>Java</b></sub></td>
-    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"><br><sub><b>Python</b></sub></td>
-    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"><br><sub><b>Docker</b></sub></td>
-    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux"><br><sub><b>Linux</b></sub></td>
   </tr>
 </table>
 </div>
