@@ -39,9 +39,9 @@ Estos son algunos de los proyectos que desarrollé durante la universidad. Los d
 
 | Sistema | Stack | Demo | Código |
 | :--- | :---: | :---: | :---: |
-| **EcoSólido:** sistema para gestionar residuos sólidos empresariales | React · Spring Boot · Leaflet · Supabase (PostgreSQL) · Postman · Render | [Ver demo](https://ecosolido-frontend.onrender.com) | [Repositorio](https://github.com/salvagd09/EcoSolido) |
-| **Sistema de inventario y gestión comercial** para una tienda de muebles | React · TypeScript · Spring Boot · Supabase (PostgreSQL) · Render | [Ver demo](https://cmd-gestionserviciosti.onrender.com) | [Repositorio](https://github.com/salvagd09/CMD_GestionServiciosTI) |
-| **GESTAFOOD:** sistema de gestión de pedidos e insumos para restaurantes | React · FastAPI · Docker · Locust(de Python) · Railway | — | [Repositorio](https://github.com/salvagd09/ProyectoIntegrador) |
+| **EcoSólido:** sistema para gestionar residuos sólidos empresariales | React, Spring Boot, Leaflet, Supabase (PostgreSQL), Postman, Render | [Ver demo](https://ecosolido-frontend.onrender.com) | [Repositorio](https://github.com/salvagd09/EcoSolido) |
+| **Sistema de inventario y gestión comercial** para una tienda de muebles | React, TypeScript, Spring Boot, Supabase (PostgreSQL), Render | [Ver demo](https://cmd-gestionserviciosti.onrender.com) | [Repositorio](https://github.com/salvagd09/CMD_GestionServiciosTI) |
+| **GESTAFOOD:** sistema de gestión de pedidos e insumos para restaurantes | React, FastAPI, Docker, Locust(de Python), Railway | — | [Repositorio](https://github.com/salvagd09/ProyectoIntegrador) |
 
 </div>
 
