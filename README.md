@@ -26,6 +26,7 @@ También me ocupo de la calidad: pruebo que las APIs funcionen correctamente con
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"><br><sub><b>MySQL</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"><br><sub><b>Docker</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman"><br><sub><b>Postman</b></sub></td>
+    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/locust/locust-original.svg" alt="Locust"><br><sub><b>Locust</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase"><br><sub><b>Supabase</b></sub></td>
   </tr>
 </table>
