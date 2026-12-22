@@ -20,6 +20,7 @@ Además, he apoyado en las pruebas de que las APIs funcionen correctamente usand
 </table>
 </div>
 ## Proyectos académicos
+
 Estos son demos de 2 de mis proyectos que he hecho en todos estos años que he estado estudiando en la universidad que están activados tanto a nivel frontend como backend. 
 <div align="center">
 
