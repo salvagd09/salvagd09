@@ -24,10 +24,12 @@ Además, he apoyado en las pruebas de que las APIs funcionen correctamente usand
 Estos son demos de 2 de mis proyectos que he hecho en todos estos años que he estado estudiando en la universidad que están activados tanto a nivel frontend como backend. 
 
 <div align="center">
+  
 | Sistema | Stack | Demo |
 | :--- | :---: | :---: |
 | EcoSólido:Sistema para gestionar residuos sólidos empresariales | React · Spring Boot · Leaflet  · Supabase(PostgreSQL) · Postman · Render| [Ver](https://ecosolido-frontend.onrender.com) |
 | Sistema de inventario y gestión comercial para tienda de muebles | React · Spring Boot · Supabase(PostgreSQL) · Render | [Ver](https://cmd-gestionserviciosti.onrender.com) |
+
 </div>
 
 ## Contacto
