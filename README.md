@@ -9,7 +9,7 @@ Desarrollo aplicaciones web completas, del frontend y el backend a la base de da
 
 También me ocupo de la calidad: pruebo que las APIs funcionen correctamente con **Postman**, valido los datos con **SQL** y he hecho pruebas de carga con **Locust**.
 
-## En qué estoy ahora
+## ¿En qué estoy ahora?
 - Buscando **prácticas preprofesionales** en desarrollo de software, QA o automatización de procesos (desde enero de 2027).
 - Manteniendo en producción mis proyectos EcoSólido y el sistema de gestión comercial para una tienda de muebles.
 - Reforzando pruebas automatizadas con Selenium y análisis de datos con Power BI.
