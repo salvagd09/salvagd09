@@ -26,7 +26,7 @@ También me ocupo de la calidad: pruebo que las APIs funcionen correctamente con
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"><br><sub><b>MySQL</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"><br><sub><b>Docker</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman"><br><sub><b>Postman</b></sub></td>
-    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/locust/locust-original.svg" alt="Locust"><br><sub><b>Locust</b></sub></td>
+    <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Locust"><br><sub><b>Python</b></sub></td>
     <td align="center" width="115"><img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase"><br><sub><b>Supabase</b></sub></td>
   </tr>
 </table>
@@ -41,7 +41,7 @@ Estos son algunos de los proyectos que desarrollé durante la universidad. Los d
 | :--- | :---: | :---: | :---: |
 | **EcoSólido:** sistema para gestionar residuos sólidos empresariales | React · Spring Boot · Leaflet · Supabase (PostgreSQL) · Postman · Render | [Ver demo](https://ecosolido-frontend.onrender.com) | [Repositorio](https://github.com/salvagd09/EcoSolido) |
 | **Sistema de inventario y gestión comercial** para una tienda de muebles | React · TypeScript · Spring Boot · Supabase (PostgreSQL) · Render | [Ver demo](https://cmd-gestionserviciosti.onrender.com) | [Repositorio](https://github.com/salvagd09/CMD_GestionServiciosTI) |
-| **GESTAFOOD:** sistema de gestión de pedidos e insumos para restaurantes | React · FastAPI · Docker · Locust · Railway | — | [Repositorio](https://github.com/salvagd09/ProyectoIntegrador) |
+| **GESTAFOOD:** sistema de gestión de pedidos e insumos para restaurantes | React · FastAPI · Docker · Locust(de Python) · Railway | — | [Repositorio](https://github.com/salvagd09/ProyectoIntegrador) |
 
 </div>
 
