@@ -48,5 +48,6 @@ Estos son algunos de los proyectos que desarrollé durante la universidad. Los d
 > ℹ️ Las demos están alojadas en el plan gratuito de Render, así que la primera carga puede tardar alrededor de un minuto.
 
 ## Contacto
+- **Mi portafolio**:[Salvador Goicochea](https://salva-gd-portafolio.vercel.app/)
 - **LinkedIn:** [Salvador Goicochea](https://www.linkedin.com/in/salvador-goicochead)
 - **Correo:** [salva6770@gmail.com](mailto:salva6770@gmail.com)
